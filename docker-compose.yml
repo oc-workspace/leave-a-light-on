@@ -1,0 +1,13 @@
+services:
+  leave-a-light-on:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        SITE_URL: ${SITE_URL:-http://localhost:3000}
+    restart: unless-stopped
+    environment:
+      # 没有设置密码时拒绝启动，避免 dev 站意外公开。
+      SITE_PASSWORD: ${SITE_PASSWORD:?SITE_PASSWORD must be set in .env}
+    ports:
+      - "${BIND_ADDR:-127.0.0.1}:${HOST_PORT:-3000}:3000"

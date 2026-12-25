@@ -1,0 +1,9 @@
+{
+  "id": "weekly-report", "locale": "zh-CN", "provenance": "example",
+  "situationTags": ["probation", "put-down"],
+  "senderAlias": "不敢点发送的人", "sentAtLabel": "某个失眠的周二凌晨",
+  "ventText": "一封周报我写了两个小时。写做完的事，怕显得少；写没做完的，怕被抓住。以前我不是这样的，我以前写东西很快。我不知道是从哪天开始变成现在这样的。",
+  "supportPreference": "listen-only",
+  "replyAuthorAlias": "也写过很久周报的人",
+  "replyText": "两个小时，是在一个随时可能被挑错的地方，努力保护自己的两个小时。难怪你会累。\n\n你还记得自己以前写东西很快，那个人没有不见。今晚就写到这里也可以。我在这儿读完了。"
+}

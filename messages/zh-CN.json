@@ -1,0 +1,270 @@
+{
+  "common": {
+    "skip": "跳到正文",
+    "backHome": "返回首页",
+    "exampleTag": "示例",
+    "exampleNote": "雏形阶段的样本与信件，是根据常见处境编写的示例，不是真人投稿。",
+    "chineseOnly": "这部分内容暂时只有中文版。",
+    "copy": "复制",
+    "copied": "已复制",
+    "copyFailed": "没能复制，请长按选择文字",
+    "restart": "重新开始",
+    "next": "下一步",
+    "previous": "上一步",
+    "privacyLocal": "只在你的浏览器里，不会上传，刷新就没有了。"
+  },
+  "nav": {
+    "main": "主导航",
+    "stories": "样本馆",
+    "vent": "说一说",
+    "guides": "找方向",
+    "submit": "留下样本",
+    "emergency": "此刻很难熬",
+    "theme": "切换深浅色",
+    "language": "切换语言"
+  },
+  "footer": {
+    "manifesto": "比指责更有生命力，更为持久。",
+    "disclaimer": "这里是同伴经验共享与情绪舒缓的空间，不替代专业心理咨询或医疗诊断。",
+    "covenant": "收录公约"
+  },
+  "home": {
+    "title": "掉出轨道之后，天没有塌下来。",
+    "subtitle": "这里收着下坠、迷茫和离开主流叙事之后的普通生活，也为你留了一处可以喘口气、说说话、理清下一步的安静角落。",
+    "pathsTitle": "你现在，更接近哪一种？",
+    "paths": {
+      "breathe": { "title": "我现在很窒息", "text": "先什么都不想，跟着慢慢呼吸一会儿" },
+      "vent": { "title": "我想找地方倾诉", "text": "写完就放走，或者写成一封信" },
+      "stories": { "title": "看看别人怎么熬过来的", "text": "几段没有逆袭、但走过来了的日子" },
+      "guides": { "title": "不知道下一步怎么办", "text": "两个小工具，四份可以照着做的清单" }
+    },
+    "featured": "当时以为，后来呢",
+    "allStories": "去样本馆看看",
+    "whisperLabel": "写给此刻的一句话",
+    "whisperNext": "换一句"
+  },
+  "stories": {
+    "title": "脱轨样本馆",
+    "intro": "没有逆袭，也没有标准答案。每一篇都写了当时有多糟，也写了后来付出的代价。",
+    "filterLabel": "按经历筛选，可以多选",
+    "all": "全部",
+    "tags": {
+      "probation": "试用期受挫",
+      "left-big-tech": "离开大厂",
+      "cold-violence": "遭遇冷暴力与 PUA",
+      "layoff": "绩效垫底与裁员",
+      "gap-period": "裸辞空窗",
+      "career-pivot": "跨行重启",
+      "off-mainstream": "非主流选择"
+    },
+    "count": "{count} 篇",
+    "darkMoment": "当时以为",
+    "read": "读这一篇",
+    "resonanceCount": "{count} 次共鸣",
+    "back": "回到样本馆",
+    "fellApart": "当时以为天塌了",
+    "biggestFear": "那一刻最怕的",
+    "howSurvived": "怎么熬过那段日子的",
+    "afterward": "后来呢",
+    "toPastSelf": "如果能拍拍当时的自己",
+    "followUp": "时间回访",
+    "tradeoff": {
+      "title": "真实的权衡",
+      "incomeChange": "收入变化",
+      "recoveryDuration": "心理恢复",
+      "lost": "失去的",
+      "reclaimed": "重新拿回的"
+    },
+    "resonance": {
+      "title": "如果有一点共鸣",
+      "meToo": "我也经历过",
+      "thankYou": "谢谢你的诚实",
+      "gaveCourage": "这给了我一点勇气",
+      "note": "这里没有评论区。你的选择只记在这台设备上。"
+    }
+  },
+  "vent": {
+    "title": "说一说",
+    "intro": "不用组织语言，也不用讲道理。这里不需要注册，也没有人会评论你。",
+    "tabs": "选择倾诉方式",
+    "tabBurn": "放下就走",
+    "tabLetter": "写一封信",
+    "burn": {
+      "privacy": "你在这里写下的任何文字都不会上传到服务器，只在你的浏览器里短暂停留。",
+      "label": "想写什么都可以",
+      "placeholder": "今天……",
+      "boat": "折成纸船放走",
+      "shred": "投入碎纸机清空",
+      "goneBoat": "它漂远了。",
+      "goneShred": "它已经碎掉了，没有留下副本。",
+      "comfort": [
+        "那一刻真的很难熬。你把它写出来了。",
+        "你不需要立刻想清楚一切。",
+        "这些话不必说得有道理，也可以被放下。",
+        "先坐一会儿。接下来的事，可以晚一点再想。"
+      ],
+      "after": "如果想看看别人怎么走过类似的时刻，可以去翻翻样本馆，或者先做一次深呼吸。",
+      "toStories": "翻翻样本馆",
+      "toBreathe": "做一次深呼吸",
+      "again": "再写一点"
+    },
+    "letter": {
+      "privacy": "雏形阶段，这封信不会寄给任何真人，也不会上传。你会收到一封预先写好的回信，它按你选的处境挑选，并没有读到正文。",
+      "situation": "你现在卡在什么处境？（选填，可多选）",
+      "situations": {
+        "probation": "试用期焦虑",
+        "put-down": "被否定与打压",
+        "family": "害怕让家人失望",
+        "stuck": "想走又不敢走",
+        "tired": "只是很累"
+      },
+      "body": "你想说的话（选填）",
+      "placeholder": "可以从最近的一件小事写起",
+      "preference": "你此刻更需要哪种支持？",
+      "preferences": {
+        "listen-only": "只要听我说，别给建议",
+        "peer-experience": "想听听过来人的经验",
+        "next-steps": "想理清接下来能怎么做"
+      },
+      "submit": "收一封回信",
+      "replyTitle": "给你的回信",
+      "salutation": "你好呀，",
+      "signature": "一封提前写好的信",
+      "future": "以后这里会接入经过审核的同伴回信。现在还没有真人读到你的信，如果你需要有人回应，可以先找一个信得过的人说说。",
+      "again": "再写一封"
+    },
+    "echo": {
+      "title": "温暖回声墙",
+      "intro": "不想写也没关系，可以只是看看。",
+      "reply": "回信"
+    }
+  },
+  "safety": {
+    "title": "听起来，你正撑着很重的东西",
+    "text": "谢谢你写了出来。你可以继续写。如果有伤害自己的念头，请别一个人扛着，现在就打给他们，或者告诉身边一个信得过的人。",
+    "breathe": "先一起慢慢呼吸",
+    "privacy": "这张卡片由你的浏览器在本地判断，你写的内容没有被发送。"
+  },
+  "helplines": {
+    "call": "拨打 {number}",
+    "visit": "打开网站",
+    "emergency": "如果你或身边的人正处在危险中，请立即拨打 120 或 110。"
+  },
+  "guides": {
+    "title": "找方向",
+    "intro": "不讲大道理。先把混在一起的东西分开，再看看眼前的一小步。",
+    "toolsTitle": "两个小工具",
+    "articlesTitle": "具体处境的清单",
+    "minutes": "约 {minutes} 分钟",
+    "categories": {
+      "boundaries": "边界与自保",
+      "transition": "过渡",
+      "family": "家人",
+      "mindset": "心态"
+    },
+    "back": "回到找方向",
+    "legalNote": "文中涉及劳动法的部分是面向中国大陆的一般性信息，不是法律意见。各地执行有差异，具体情况请咨询 12333 或专业律师。",
+    "checklistNote": "勾选只在这个页面里有效，不会被记录。",
+    "quiz": {
+      "title": "是我太差，还是系统有毒？",
+      "text": "7 道选择题，把“我能改的”和“不该由我背的”分开。没有分数。",
+      "start": "开始",
+      "progress": "第 {current} 题，共 {total} 题",
+      "resultTitle": "把它们分开来看",
+      "resultIntro": "这不是诊断，也不是对你的评价，只是把你刚才说的整理了一遍。",
+      "environment": "不该全由你背的",
+      "environmentEmpty": "从你的回答里，没有看到明显的环境问题。如果你仍然觉得不舒服，那种感觉同样值得认真对待。",
+      "self": "你可以慢慢照顾的",
+      "selfEmpty": "从你的回答里，没有看到特别需要你去改的地方。你也许已经做得够多了。",
+      "steps": "接下来可以试试"
+    },
+    "fiveYear": {
+      "title": "最坏情况推演",
+      "text": "把一团恐惧，写成几件具体的事，再站远一点看它。",
+      "steps": {
+        "worry": { "question": "此刻最让你窒息的担忧是什么？", "hint": "一句话就好，比如：试用期被辞退" },
+        "month": { "question": "如果它真的发生了，接下来 30 天具体会发生什么？", "hint": "像写日程一样写：第一天、第一周、月底" },
+        "cards": { "question": "你手上其实还握着什么？", "hint": "存款能撑几个月、会做的事、可以投奔的人、能接受的普通工作" },
+        "years": { "question": "五年后回头看，这件事大概占多大？", "hint": "可以是一章、一页，或者一句话" }
+      },
+      "finish": "生成备忘卡片",
+      "empty": "写一点点就可以继续，哪怕几个字。",
+      "cardTitle": "清醒备忘",
+      "cardLabels": { "worry": "我在怕的", "month": "如果真的发生", "cards": "我还握着的", "years": "五年后回头看" },
+      "cardFoot": "写下这些的那天，我还稳得住。",
+      "saveImage": "保存为图片",
+      "copyText": "复制文字"
+    }
+  },
+  "submit": {
+    "title": "留下你的样本",
+    "intro": "如果你已经走过一段低谷，愿意的话，可以把它写给后来的人。",
+    "prototype": "雏形阶段还不能真正投稿。你写的内容不会上传，也不会保存，这里可以先看看它排成样本的样子。",
+    "covenantTitle": "收录公约",
+    "covenant": [
+      "真实而普通就好，不需要结局圆满。",
+      "请写下代价。我们不收录暴富和逆袭。",
+      "只写处境，不写具体的公司、部门和人名。",
+      "不评判别人的选择，也不劝所有人都离开。"
+    ],
+    "stepOf": "第 {current} 步，共 {total} 步",
+    "steps": ["当时", "后来", "权衡", "脱敏与确认"],
+    "fields": {
+      "authorAlias": { "label": "想用什么代称", "hint": "不要用真名或常用网名" },
+      "contextBadge": { "label": "当时的年龄和处境", "hint": "如：23岁 · 某互联网公司 · 试用期第3个月" },
+      "whatHappened": { "label": "当时发生了什么", "hint": "" },
+      "biggestFear": { "label": "那一刻最怕什么", "hint": "" },
+      "howSurvived": { "label": "怎么熬过来的", "hint": "混乱和反复都可以写" },
+      "timeElapsed": { "label": "过去多久了", "hint": "如：1年3个月后" },
+      "currentLife": { "label": "现在的生活是什么样", "hint": "" },
+      "messageToPastSelf": { "label": "想对当时的自己说", "hint": "选填" },
+      "incomeChange": { "label": "收入变化", "hint": "如：-30%、持平、波动但够花" },
+      "recoveryDuration": { "label": "恢复用了多久", "hint": "如：约5个月、还在恢复中" },
+      "lost": { "label": "失去的", "hint": "" },
+      "reclaimed": { "label": "重新拿回的", "hint": "" }
+    },
+    "required": "这一项还空着",
+    "checks": {
+      "company": "我没有写出具体的公司、部门或产品名",
+      "people": "我没有写出任何人的姓名或联系方式",
+      "consent": "我理解内容需要经过审核和脱敏才会收录"
+    },
+    "checksRequired": "请确认上面三项",
+    "followUp": "一年后，我愿意接受一次匿名回访（选填）",
+    "followUpNote": "目前不会收集联系方式。功能上线后会另行征得你的同意。",
+    "hints": {
+      "title": "可能还有能认出你或别人的信息，再看一眼：",
+      "phone": "像是手机号的数字",
+      "email": "邮箱地址",
+      "handle": "社交账号",
+      "company": "具体的公司名"
+    },
+    "finish": "看看排版后的样子",
+    "livePreview": "实时预览",
+    "previewTitle": "你的样本",
+    "previewNote": "它没有被上传或保存。想留着的话，可以复制到自己的备忘录里。",
+    "copyAll": "复制全文",
+    "edit": "回去修改",
+    "placeholderAlias": "你的代称",
+    "placeholderText": "你写下的内容会出现在这里"
+  },
+  "breathe": {
+    "title": "先喘口气",
+    "phases": { "in": "慢慢吸气", "hold": "停一下", "out": "缓缓呼气" },
+    "ready": "准备好了就开始",
+    "start": "开始",
+    "pause": "暂停",
+    "mode": "呼吸节奏",
+    "comfort": "如果屏息不舒服，就不用屏，按自己的节奏来。",
+    "anchorsTitle": "此刻只需要知道三件事",
+    "anchors": [
+      "你此刻的痛苦是真实的。",
+      "你现在的判断，被疲惫和恐惧放大了。",
+      "今晚什么决定都不用做，只需要平安度过今晚。"
+    ]
+  },
+  "notFound": {
+    "title": "这一页不在这里",
+    "text": "走错路也没关系，可以从首页重新开始。"
+  }
+}

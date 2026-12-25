@@ -1,0 +1,9 @@
+{
+  "id": "new-year-dinner", "locale": "zh-CN", "provenance": "example",
+  "situationTags": ["family", "stuck"],
+  "senderAlias": "还没买票的人", "sentAtLabel": "离春节还有三周",
+  "ventText": "我妈跟所有亲戚说我在大公司。上个月我已经离职了，还没敢讲。她昨天问我年终奖够不够换个冰箱，我说够。挂了电话我就在算，冰箱要多少钱。",
+  "supportPreference": "peer-experience",
+  "replyAuthorAlias": "晚了半年才说的人",
+  "replyText": "看到冰箱那里，我停了一会儿。你没有不在乎她，你是太在乎了。\n\n有的人是在饭桌上说的，有的人是先发了一段文字。常见的情形是，对方会先慌，说几句不太好听的话，过几天再来问你钱够不够用。也有慢一些的，要几个月。\n\n不用赶在过年前讲。等你准备好了，可以先只说一句：“我换了个安排，现在还稳得住。”"
+}

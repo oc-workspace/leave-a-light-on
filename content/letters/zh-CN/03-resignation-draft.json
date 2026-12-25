@@ -1,0 +1,9 @@
+{
+  "id": "resignation-draft", "locale": "zh-CN", "provenance": "example",
+  "situationTags": ["stuck", "tired"],
+  "senderAlias": "草稿箱第七版", "sentAtLabel": "周日晚上九点四十",
+  "ventText": "辞职信在草稿箱里躺了两个月，改到第七版。每次想发，就想到房租、社保、下一份会不会更差。不发，又一到周日晚上就胃疼。我好像在等一个人替我决定。",
+  "supportPreference": "next-steps",
+  "replyAuthorAlias": "算过账的人",
+  "replyText": "走和留都有代价，所以才会改到第七版，这不是优柔寡断。\n\n也许可以先不决定走不走，只做一件事：写下每个月最少要花多少钱，再看存款能撑几个月。然后给自己定一个日期，比如六周后，到那天再看一次，这期间悄悄更新简历。\n\n还有胃疼，请去看一下。它不用等你做完决定。"
+}

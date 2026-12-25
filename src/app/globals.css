@@ -1,0 +1,121 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where([data-theme='dark'], [data-theme='dark'] *));
+
+:root {
+  color-scheme: light;
+  --paper: #faf7f2;
+  --paper-deep: #f1ebdf;
+  --card: #fffdf9;
+  --ink: #2c2a29;
+  --muted: #6a6561;
+  --line: #e3dbcd;
+  --sage: #4b6a5e;
+  --sage-soft: #e3eae3;
+  --clay: #9a5336;
+  --clay-soft: #f6e6db;
+  --on-accent: #fffdf9;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #1a1918;
+  --paper-deep: #211f1d;
+  --card: #262421;
+  --ink: #ece5da;
+  --muted: #aaa196;
+  --line: #3a3631;
+  --sage: #9dbcad;
+  --sage-soft: #2b3631;
+  --clay: #e0a182;
+  --clay-soft: #3b2c24;
+  --on-accent: #1a1918;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-deep: var(--paper-deep);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-clay: var(--clay);
+  --color-clay-soft: var(--clay-soft);
+  --color-on-accent: var(--on-accent);
+  --font-sans: var(--sans);
+  --font-serif: var(--serif);
+}
+
+html {
+  --sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --serif: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', 'STSong', serif;
+  --leading: 1.85;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+html:lang(en) {
+  --sans: system-ui, 'Segoe UI', Roboto, 'PingFang SC', sans-serif;
+  --serif: 'Iowan Old Style', Charter, Georgia, 'Songti SC', serif;
+  --leading: 1.75;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: var(--leading);
+  transition: background-color 400ms ease, color 400ms ease;
+}
+
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--serif);
+    font-weight: 600;
+    line-height: 1.45;
+  }
+  button, summary, label { cursor: pointer; }
+  button:disabled { cursor: not-allowed; opacity: 0.5; }
+  :focus-visible { outline: 2px solid var(--sage); outline-offset: 3px; }
+  ::selection { background: var(--clay-soft); }
+}
+
+@layer components {
+  .page { @apply mx-auto w-full max-w-[720px] px-5; }
+  .page-wide { @apply mx-auto w-full max-w-[1040px] px-5; }
+  .btn-primary, .btn-quiet { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 py-2 text-[15px] transition-colors duration-300; }
+  .btn-primary { @apply bg-sage text-on-accent hover:opacity-90; }
+  .btn-quiet { @apply border border-line bg-card text-ink hover:border-sage; }
+  .link { @apply text-sage underline decoration-line underline-offset-4 transition-colors duration-300 hover:decoration-sage; }
+  .field { @apply w-full rounded-xl border border-line bg-card px-4 py-3 text-base leading-[1.85] text-ink transition-colors duration-300 placeholder:text-muted focus:border-sage focus:outline-none; }
+  .chip { @apply inline-flex min-h-10 items-center rounded-full border border-line bg-card px-4 py-1.5 text-sm transition-colors duration-300 hover:border-sage; }
+  .chip-on { @apply border-sage bg-sage-soft text-ink; }
+}
+
+.fade-in { animation: fade-in 500ms ease both; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(6px); } }
+
+.leave-boat { animation: leave-boat 1800ms ease-in both; }
+@keyframes leave-boat {
+  30% { opacity: 1; transform: scale(0.7) rotate(-2deg); }
+  100% { opacity: 0; transform: translate(45%, -30%) scale(0.12) rotate(5deg); filter: blur(2px); }
+}
+
+.leave-shred {
+  animation: leave-shred 1800ms ease-in both;
+  mask-image: repeating-linear-gradient(90deg, #000 0 calc(14px - var(--gap)), transparent calc(14px - var(--gap)) 14px);
+}
+@property --gap { syntax: '<length>'; inherits: false; initial-value: 0px; }
+@keyframes leave-shred {
+  35% { --gap: 4px; opacity: 1; transform: none; }
+  100% { --gap: 14px; opacity: 0; transform: translateY(90px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .fade-in { animation: none; }
+  .leave-boat, .leave-shred { animation: soft-out 600ms ease both; }
+  @keyframes soft-out { to { opacity: 0; } }
+}

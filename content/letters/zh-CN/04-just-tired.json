@@ -1,0 +1,9 @@
+{
+  "id": "just-tired", "locale": "zh-CN", "provenance": "example",
+  "situationTags": ["tired"],
+  "senderAlias": "没什么大事", "sentAtLabel": "一个普通的周四傍晚",
+  "ventText": "其实没有发生什么。没被骂，也没被裁。就是下班走到小区门口，不想上楼，也不想去别的地方，在花坛边坐了四十分钟。跟别人比我这算什么呢，所以也没跟谁说。",
+  "supportPreference": "listen-only",
+  "replyAuthorAlias": "也坐过花坛的人",
+  "replyText": "没有发生什么，也可以很累。累不需要和谁比过之后才算数。\n\n谢谢你把那四十分钟写下来。以后想坐多久就坐多久，不用给它找理由。"
+}

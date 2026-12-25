@@ -1,0 +1,72 @@
+{
+  "common": {
+    "skip": "Skip to content",
+    "backHome": "Back to home",
+    "exampleTag": "Example",
+    "exampleNote": "In this prototype, stories and letters are written examples based on common situations, not real submissions.",
+    "chineseOnly": "This section is only available in Chinese for now.",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyFailed": "Couldn't copy. Please select the text instead"
+  },
+  "nav": {
+    "main": "Main",
+    "stories": "Stories",
+    "vent": "Let it out",
+    "guides": "Find a way",
+    "submit": "Share yours",
+    "emergency": "I'm struggling",
+    "theme": "Switch light or dark",
+    "language": "Switch language"
+  },
+  "footer": {
+    "manifesto": "More alive than blame, and longer lasting.",
+    "disclaimer": "A space for peer experience and emotional relief. It does not replace professional counselling or medical care.",
+    "covenant": "What we accept"
+  },
+  "home": {
+    "title": "You left the track. The sky didn't fall.",
+    "subtitle": "Ordinary lives after falling, drifting and stepping off the expected path. And a quiet corner to breathe, let it out, and find your next step.",
+    "pathsTitle": "Which is closest to you right now?",
+    "paths": {
+      "breathe": { "title": "I can't breathe", "text": "Think of nothing and breathe slowly for a while" },
+      "vent": { "title": "I need to let it out", "text": "Write and let it go, or write a letter" },
+      "stories": { "title": "How did others get through?", "text": "No triumphs, just people who came through" },
+      "guides": { "title": "I don't know what's next", "text": "Two small tools and four checklists" }
+    },
+    "featured": "What it felt like, and then",
+    "allStories": "See all stories",
+    "whisperLabel": "A line for right now",
+    "whisperNext": "Another one"
+  },
+  "safety": {
+    "title": "It sounds like you're carrying something heavy",
+    "text": "Thank you for writing it down. You can keep writing. If you're thinking about hurting yourself, please don't carry it alone. Call one of these now, or tell someone you trust.",
+    "breathe": "Breathe slowly together first",
+    "privacy": "Your browser showed this card locally. Nothing you wrote was sent."
+  },
+  "helplines": {
+    "call": "Call {number}",
+    "visit": "Open website",
+    "emergency": "If you or someone near you is in danger, call your local emergency number now."
+  },
+  "breathe": {
+    "title": "Catch your breath",
+    "phases": { "in": "Breathe in slowly", "hold": "Pause", "out": "Breathe out gently" },
+    "ready": "Start when you're ready",
+    "start": "Start",
+    "pause": "Pause",
+    "mode": "Breathing rhythm",
+    "comfort": "If holding feels uncomfortable, don't hold. Go at your own pace.",
+    "anchorsTitle": "Only three things to know right now",
+    "anchors": [
+      "The pain you feel is real.",
+      "Exhaustion and fear are making everything look bigger.",
+      "You don't have to decide anything tonight. Just get through tonight safely."
+    ]
+  },
+  "notFound": {
+    "title": "This page isn't here",
+    "text": "Wrong turns are fine. You can start again from home."
+  }
+}
