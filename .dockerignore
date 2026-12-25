@@ -3,4 +3,4 @@ node_modules
 .git
 .env*
 *.tsbuildinfo
-*.local.md
+*.local.*
