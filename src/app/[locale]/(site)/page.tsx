@@ -1,11 +1,12 @@
-import { Feather, Wind } from 'lucide-react';
+import { Feather, Signpost, Wind } from 'lucide-react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/types/content';
 
 const ACTIONS = [
-  { key: 'vent', icon: Feather, card: 'bg-sage-soft', tint: 'text-sage' },
-  { key: 'breathe', icon: Wind, card: 'bg-clay-soft', tint: 'text-clay' },
+  { key: 'vent', icon: Feather, card: 'bg-sage-soft', tint: 'text-sage', item: '' },
+  { key: 'breathe', icon: Wind, card: 'bg-clay-soft', tint: 'text-clay', item: '' },
+  { key: 'guides', icon: Signpost, card: 'bg-paper-deep', tint: 'text-sage', item: 'sm:col-span-2' },
 ] as const;
 
 export default async function HomePage({ params }: { params: Promise<{ locale: Locale }> }) {
@@ -22,8 +23,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
       </article>
       <nav aria-label={t('actionsLabel')} className="mt-12">
         <ul className="grid gap-3 sm:grid-cols-2">
-          {ACTIONS.map(({ key, icon: Icon, card, tint }) => (
-            <li key={key}>
+          {ACTIONS.map(({ key, icon: Icon, card, tint, item }) => (
+            <li key={key} className={item}>
               <Link
                 href={`/${key}`}
                 className={`flex h-full items-start gap-4 rounded-2xl p-5 transition-opacity duration-300 hover:opacity-80 ${card}`}
@@ -37,7 +38,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
             </li>
           ))}
         </ul>
-        <Link href="/guides" className="link mt-5 inline-block py-2 text-[15px]">{t('guides')}</Link>
       </nav>
     </div>
   );

@@ -38,9 +38,9 @@
     "actionsLabel": "What you can do now",
     "actions": {
       "vent": { "title": "I want to say what's hard", "text": "It stays in your browser. No one will read it for now" },
-      "breathe": { "title": "I'm hurting right now", "text": "Think of nothing and breathe slowly for a while" }
-    },
-    "guides": "Think through what's next"
+      "breathe": { "title": "I'm hurting right now", "text": "Think of nothing and breathe slowly for a while" },
+      "guides": { "title": "I don't know what to do next", "text": "Two small tools and four checklists" }
+    }
   },
   "safety": {
     "title": "It sounds like you're carrying something heavy",
