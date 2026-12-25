@@ -37,7 +37,7 @@ test('“只听”模式的回信没有建议和链接', () => {
   assert.equal(reply.link, undefined);
   assert.deepEqual(reply.paragraphs, [library.openings.tired, library.listenOnly]);
   assert.ok(composeReply(library, [], 'next-steps').link);
-  assert.equal(composeReply(library, ['stuck', 'tired', 'family'], 'peer-experience').paragraphs.length, 4);
+  assert.equal(composeReply(library, ['stuck', 'tired', 'family'], 'next-steps').paragraphs.length, 4);
 });
 
 test('自测结果归类，并把身体状况放在最前', () => {

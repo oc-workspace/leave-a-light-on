@@ -25,19 +25,24 @@
     "covenant": "What we accept"
   },
   "home": {
-    "title": "You left the track. The sky didn't fall.",
-    "subtitle": "Ordinary lives after falling, drifting and stepping off the expected path. And a quiet corner to breathe, let it out, and find your next step.",
-    "pathsTitle": "Which is closest to you right now?",
-    "paths": {
-      "breathe": { "title": "I can't breathe", "text": "Think of nothing and breathe slowly for a while" },
-      "vent": { "title": "I need to let it out", "text": "Write and let it go, or write a letter" },
-      "stories": { "title": "How did others get through?", "text": "No triumphs, just people who came through" },
-      "guides": { "title": "I don't know what's next", "text": "Two small tools and four checklists" }
+    "title": "This light was left on for you.",
+    "letter": [
+      "Today I read a news story. Someone very young had left this world.",
+      "I didn't know them, and I don't know what those days held. I have been through workplace bullying myself, so it moved me deeply.",
+      "Later I read an article that said what we can do at times like this is offer some support and encouragement to people who are struggling. So I thought I'd make a site. Maybe it could help a little.",
+      "We are so used to measuring ourselves by grades and performance that, after a while, getting one thing wrong feels like being wrong altogether. But a job or a review can't measure the whole of a person.",
+      "If things are hard for you right now, I hope you know you're not the only one, and you don't have to figure it out alone.",
+      "This place has only just begun. There are no stories from others here yet, and I don't want to make any up for you. Sit for a while."
+    ],
+    "written": "Written on 25 December 2026",
+    "actionsLabel": "What you can do now",
+    "actions": {
+      "vent": { "title": "I want to say what's hard", "text": "It stays in your browser. No one will read it for now" },
+      "breathe": { "title": "I'm hurting right now", "text": "Think of nothing and breathe slowly for a while" }
     },
-    "featured": "What it felt like, and then",
-    "allStories": "See all stories",
-    "whisperLabel": "A line for right now",
-    "whisperNext": "Another one"
+    "guides": "Think through what's next",
+    "helplines": "Talk to someone right now",
+    "helplinesNote": "These are public helplines. They are not run by this site."
   },
   "safety": {
     "title": "It sounds like you're carrying something heavy",

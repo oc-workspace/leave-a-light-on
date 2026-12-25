@@ -3,14 +3,14 @@
 import { useTranslations } from 'next-intl';
 import { Link, usePathname } from '@/i18n/navigation';
 
-const ITEMS = ['stories', 'vent', 'guides', 'submit'] as const;
+export type NavItem = 'stories' | 'vent' | 'guides' | 'submit';
 
-export function NavLinks() {
+export function NavLinks({ items }: { items: NavItem[] }) {
   const t = useTranslations('nav');
   const pathname = usePathname();
   return (
-    <ul className="flex justify-between gap-x-2 md:gap-x-4">
-      {ITEMS.map((item) => {
+    <ul className="flex gap-x-6 md:gap-x-4">
+      {items.map((item) => {
         const active = pathname === `/${item}` || pathname.startsWith(`/${item}/`);
         return (
           <li key={item}>

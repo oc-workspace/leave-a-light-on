@@ -6,11 +6,11 @@ import { Link } from '@/i18n/navigation';
 import { composeReply, type ComposedReply } from '@/lib/reply';
 import { detectCrisis } from '@/lib/safety';
 import {
+  REPLY_PREFERENCES,
   SITUATIONS,
-  SUPPORT_PREFERENCES,
   type ReplyLibrary,
+  type ReplyPreference,
   type Situation,
-  type SupportPreference,
 } from '@/types/content';
 import { PrivateTextarea } from '../ui/PrivateTextarea';
 import { SafetyBanner } from './SafetyBanner';
@@ -19,7 +19,7 @@ export function AnonymousLetterForm({ library }: { library: ReplyLibrary }) {
   const t = useTranslations('vent.letter');
   const [situations, setSituations] = useState<Situation[]>([]);
   const [text, setText] = useState('');
-  const [preference, setPreference] = useState<SupportPreference>('listen-only');
+  const [preference, setPreference] = useState<ReplyPreference>('listen-only');
   const [reply, setReply] = useState<ComposedReply | null>(null);
   const [concern, setConcern] = useState(false);
   const replyRef = useRef<HTMLHeadingElement>(null);
@@ -98,7 +98,7 @@ export function AnonymousLetterForm({ library }: { library: ReplyLibrary }) {
       </div>
       <fieldset>
         <legend className="mb-2">{t('preference')}</legend>
-        {SUPPORT_PREFERENCES.map((item) => (
+        {REPLY_PREFERENCES.map((item) => (
           <label key={item} className="flex min-h-11 items-center gap-3">
             <input
               type="radio"

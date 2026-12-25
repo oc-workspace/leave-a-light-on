@@ -8,7 +8,7 @@ import { BurnAfterWriting } from './BurnAfterWriting';
 
 const TABS = ['burn', 'letter'] as const;
 
-export function VentRoom({ library }: { library: ReplyLibrary }) {
+export function VentRoom({ library, hasStories }: { library: ReplyLibrary; hasStories: boolean }) {
   const t = useTranslations('vent');
   const [active, setActive] = useState(0);
   const refs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -45,7 +45,7 @@ export function VentRoom({ library }: { library: ReplyLibrary }) {
       </div>
       {/* 两个面板都保持挂载，切换时不会丢掉正在写的内容。 */}
       <div role="tabpanel" id="panel-burn" aria-labelledby="tab-burn" hidden={active !== 0} className="mt-6">
-        <BurnAfterWriting />
+        <BurnAfterWriting hasStories={hasStories} />
       </div>
       <div role="tabpanel" id="panel-letter" aria-labelledby="tab-letter" hidden={active !== 1} className="mt-6">
         <AnonymousLetterForm library={library} />

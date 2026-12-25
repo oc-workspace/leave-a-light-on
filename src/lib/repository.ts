@@ -1,10 +1,12 @@
 import 'server-only';
 import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
+import { siteConfig } from '@/config/site';
 import type {
   EchoLetter,
   GuideArticle,
   Locale,
+  Provenance,
   QuizQuestion,
   ReplyLibrary,
   Story,
@@ -44,9 +46,11 @@ async function readSingle<T>(kind: string, locale: Locale): Promise<T> {
   return fallback;
 }
 
+const isVisible = (item: { provenance: Provenance }) => siteConfig.showExamples || item.provenance === 'contributed';
+
 export async function getStories(locale: Locale): Promise<Story[]> {
   const stories = await readWithFallback<Story>('stories', locale, (story) => story.slug);
-  return stories.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  return stories.filter(isVisible).sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 }
 
 export async function getStory(locale: Locale, slug: string): Promise<Story | undefined> {
@@ -60,9 +64,9 @@ export async function getGuide(locale: Locale, slug: string): Promise<GuideArtic
   return (await getGuides(locale)).find((guide) => guide.slug === slug);
 }
 
-export const getLetters = (locale: Locale) =>
-  readWithFallback<EchoLetter>('letters', locale, (letter) => letter.id);
+export async function getLetters(locale: Locale): Promise<EchoLetter[]> {
+  return (await readWithFallback<EchoLetter>('letters', locale, (letter) => letter.id)).filter(isVisible);
+}
 
 export const getReplyLibrary = (locale: Locale) => readSingle<ReplyLibrary>('replies', locale);
 export const getQuiz = (locale: Locale) => readSingle<QuizQuestion[]>('quiz', locale);
-export const getWhispers = (locale: Locale) => readSingle<string[]>('whispers', locale);

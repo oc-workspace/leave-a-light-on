@@ -1,4 +1,5 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { notFound } from 'next/navigation';
 import { StoryBrowser } from '@/components/stories/StoryBrowser';
 import { ChineseOnlyNote, ExampleNote } from '@/components/ui/Notes';
 import { PageHeader } from '@/components/ui/PageHeader';
@@ -16,6 +17,7 @@ export default async function StoriesPage({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const [t, stories] = await Promise.all([getTranslations('stories'), getStories(locale)]);
+  if (!stories.length) notFound();
   return (
     <div className="page-wide">
       <PageHeader title={t('title')} intro={t('intro')}>

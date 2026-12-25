@@ -32,7 +32,8 @@ docker compose up -d --build
 
 | 想改什么 | 在哪里 |
 |---|---|
-| 站名、Slogan、是否允许搜索引擎收录 | `src/config/site.ts` |
+| 站名、Slogan、是否允许搜索引擎收录、是否显示示例与投稿入口 | `src/config/site.ts` |
+| 首页的信 | `messages/*.json` 的 `home.letter` |
 | 心理援助热线 | `src/config/helplines.ts` |
 | 界面文案 | `messages/*.json`，英文缺少的键会回退到中文 |
 | 样本、指引、信件、回信、自测题 | `content/<类型>/<语言>/*.json` |
@@ -43,7 +44,8 @@ docker compose up -d --build
 
 - 没有后端。倾诉、信件、投稿和工具里的文字都不会上传，也不会保存。
 - 浏览器只存两样东西：深浅色偏好，以及共鸣按钮的选择。
-- 种子样本和信件是编写的示例，`provenance` 为 `example`，界面会标明。
+- 种子样本和信件是编写的示例，`provenance` 为 `example`，目前不在站点上显示（`showExamples`）。
+- 投稿还不能保存，入口暂不展示（`submissionOpen`）。
 - 共鸣数从 0 开始，不预填数字；为 0 时不显示。
 
 ## 上线前必须完成

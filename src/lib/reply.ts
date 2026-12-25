@@ -1,4 +1,4 @@
-import type { LinkRef, ReplyLibrary, Situation, SupportPreference } from '@/types/content';
+import type { LinkRef, ReplyLibrary, ReplyPreference, Situation } from '@/types/content';
 
 export interface ComposedReply {
   paragraphs: string[];
@@ -9,7 +9,7 @@ export interface ComposedReply {
 export function composeReply(
   library: ReplyLibrary,
   situations: Situation[],
-  preference: SupportPreference,
+  preference: ReplyPreference,
 ): ComposedReply {
   const primary = situations[0] ?? 'none';
   const openings = situations.length
@@ -19,6 +19,6 @@ export function composeReply(
   if (preference === 'listen-only') {
     return { paragraphs: [...openings, library.listenOnly] };
   }
-  const body = (preference === 'peer-experience' ? library.peerExperience : library.nextSteps)[primary];
+  const body = library.nextSteps[primary];
   return { paragraphs: [...openings, body.text, library.closing], link: body.link };
 }

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
 import { test } from 'node:test';
 import { helplines } from '../src/config/helplines.ts';
+import { siteConfig } from '../src/config/site.ts';
 import { mergeMessages } from '../src/i18n/merge.ts';
 import { findIdentityHints } from '../src/lib/anonymize.ts';
 import { SITUATIONS, STORY_TAGS } from '../src/types/content.ts';
@@ -39,14 +40,17 @@ test('示例内容不得伪造共鸣数，也不含可识别信息', () => {
 });
 
 test('回信与自测里的站内链接都有效', () => {
+  const visible = stories.filter((story) => siteConfig.showExamples || story.provenance === 'contributed');
   const pages = new Set([
-    '/breathe', '/stories', '/guides', '/vent', '/submit',
-    ...stories.map((story) => `/stories/${story.slug}`),
+    '/breathe', '/guides', '/vent',
+    ...(visible.length ? ['/stories'] : []),
+    ...(siteConfig.submissionOpen ? ['/submit'] : []),
+    ...visible.map((story) => `/stories/${story.slug}`),
     ...guides.map((guide) => `/guides/${guide.slug}`),
   ]);
   const text = JSON.stringify([collection('replies'), collection('quiz')]);
   const hrefs = [...text.matchAll(/"href":"([^"#]+)/g)].map((match) => match[1]);
-  assert.ok(hrefs.length > 10);
+  assert.ok(hrefs.length >= 6);
   for (const href of hrefs) assert.ok(pages.has(href), href);
 });
 

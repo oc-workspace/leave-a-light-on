@@ -11,13 +11,15 @@ export function Footer() {
         <div className="max-w-[520px] space-y-3">
           <p className="font-serif text-lg text-ink">{t('manifesto')}</p>
           <p>{t('disclaimer')}</p>
-          {siteConfig.isPrototype && <p>{common('exampleNote')}</p>}
+          {siteConfig.showExamples && <p>{common('exampleNote')}</p>}
         </div>
-        <div className="md:text-right">
-          <Link href="/submit#covenant" className="link inline-block py-1.5">
-            {t('covenant')}
-          </Link>
-        </div>
+        {siteConfig.submissionOpen && (
+          <div className="md:text-right">
+            <Link href="/submit#covenant" className="link inline-block py-1.5">
+              {t('covenant')}
+            </Link>
+          </div>
+        )}
       </div>
     </footer>
   );

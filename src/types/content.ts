@@ -17,6 +17,10 @@ export type Situation = (typeof SITUATIONS)[number];
 export const SUPPORT_PREFERENCES = ['listen-only', 'peer-experience', 'next-steps'] as const;
 export type SupportPreference = (typeof SUPPORT_PREFERENCES)[number];
 
+/** 预设回信能提供的支持。过来人的经验只能来自真人，不预先编写。 */
+export const REPLY_PREFERENCES = ['listen-only', 'next-steps'] as const satisfies readonly SupportPreference[];
+export type ReplyPreference = (typeof REPLY_PREFERENCES)[number];
+
 export const RESONANCES = ['meToo', 'thankYou', 'gaveCourage'] as const;
 export type Resonance = (typeof RESONANCES)[number];
 
@@ -87,7 +91,6 @@ export interface LinkRef {
 export interface ReplyLibrary {
   openings: Record<Situation | 'none', string>;
   listenOnly: string;
-  peerExperience: Record<Situation | 'none', { text: string; link: LinkRef }>;
   nextSteps: Record<Situation | 'none', { text: string; link: LinkRef }>;
   closing: string;
 }
