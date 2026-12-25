@@ -49,7 +49,6 @@ export default async function GuidePage({ params }: Props) {
         </div>
         <footer className="mt-12 space-y-2 border-t border-line pt-6 text-sm text-muted">
           <p>{t('checklistNote')}</p>
-          {guide.legalNote && <p>{t('legalNote')}</p>}
         </footer>
       </article>
     </div>

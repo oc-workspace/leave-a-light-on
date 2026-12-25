@@ -78,8 +78,6 @@ export interface GuideArticle {
   category: 'boundaries' | 'transition' | 'family' | 'mindset';
   readingMinutes: number;
   summary: string;
-  /** 涉及劳动法等内容时为 true，页面会附上“非法律意见”说明。 */
-  legalNote?: boolean;
   sections: { heading: string; body: string; checklist?: string[] }[];
 }
 

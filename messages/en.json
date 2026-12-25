@@ -40,9 +40,7 @@
       "vent": { "title": "I want to say what's hard", "text": "It stays in your browser. No one will read it for now" },
       "breathe": { "title": "I'm hurting right now", "text": "Think of nothing and breathe slowly for a while" }
     },
-    "guides": "Think through what's next",
-    "helplines": "Talk to someone right now",
-    "helplinesNote": "These are public helplines. They are not run by this site."
+    "guides": "Think through what's next"
   },
   "safety": {
     "title": "It sounds like you're carrying something heavy",

@@ -1,6 +1,7 @@
 import type { Helpline, Locale } from '@/types/content';
 
 /**
+ * 只供安全卡片使用：写出自伤或轻生表达时才出现，不作为页面模块常驻展示。
  * 错误的号码会造成真实伤害。修改时必须更新 source 与 checkedAt；
  * 正式上线前需要人工逐一拨测。
  */

@@ -1,6 +1,5 @@
-import { ChevronDown, Feather, Wind } from 'lucide-react';
+import { Feather, Wind } from 'lucide-react';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { HelplineList } from '@/components/breathe/HelplineList';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/types/content';
 
@@ -40,14 +39,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
         </ul>
         <Link href="/guides" className="link mt-5 inline-block py-2 text-[15px]">{t('guides')}</Link>
       </nav>
-      <details className="group mt-1 text-[15px]">
-        <summary className="inline-flex min-h-11 items-center gap-1.5 text-muted transition-colors duration-300 hover:text-ink">
-          {t('helplines')}
-          <ChevronDown size={16} aria-hidden className="transition-transform duration-300 group-open:rotate-180" />
-        </summary>
-        <p className="mt-2 text-sm text-muted">{t('helplinesNote')}</p>
-        <HelplineList />
-      </details>
     </div>
   );
 }
